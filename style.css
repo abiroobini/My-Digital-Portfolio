@@ -1,0 +1,623 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    background:linear-gradient(135deg,#020617,#0f172a,#1e3a8a);
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+
+}
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+}
+
+.logo{
+
+    color:#00e5ff;
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:25px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#00e5ff;
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:120px 8%;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+.hero-content h3{
+
+    font-size:28px;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+
+    color:#00e5ff;
+
+    margin-top:10px;
+
+}
+
+.hero-content h2{
+
+    margin-top:15px;
+
+    font-size:30px;
+
+}
+
+.hero-content p{
+
+    margin-top:20px;
+
+    line-height:1.8;
+
+    color:#d1d5db;
+
+    font-size:18px;
+
+}
+
+/* ==========================
+   PROFILE IMAGE
+========================== */
+
+.hero-image img{
+
+    width:330px;
+
+    height:330px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid cyan;
+
+    box-shadow:0 0 30px cyan;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:14px 28px;
+
+    background:#00e5ff;
+
+    color:black;
+
+    border-radius:35px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px cyan;
+
+}
+
+/* ==========================
+   SOCIAL ICONS
+========================== */
+
+.social-icons{
+
+    margin-top:30px;
+
+}
+
+.social-icons a{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-right:20px;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    color:#00e5ff;
+
+    transform:translateY(-5px) scale(1.2);
+
+}
+
+/* ==========================
+   SECTION
+========================== */
+
+section{
+
+    padding:90px 10%;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    color:#00e5ff;
+
+    font-size:38px;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   GLASS CARD
+========================================== */
+
+.glass-card{
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    line-height:1.8;
+
+    transition:0.4s;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(0,229,255,.4);
+
+}
+
+/* ==========================================
+   EDUCATION
+========================================== */
+
+.timeline{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.timeline-card{
+
+    background:rgba(255,255,255,0.08);
+
+    border-left:5px solid cyan;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    transition:0.4s;
+
+}
+
+.timeline-card:hover{
+
+    transform:translateX(10px);
+
+    box-shadow:0 0 20px cyan;
+
+}
+
+.timeline-card h3{
+
+    color:#00e5ff;
+
+    margin-bottom:8px;
+
+}
+
+.timeline-card span{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+}
+
+/* ==========================================
+   SKILLS
+========================================== */
+
+.skills-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+
+    gap:20px;
+
+}
+
+.skill-card{
+
+    background:rgba(255,255,255,0.08);
+
+    border:2px solid rgba(0,229,255,.3);
+
+    padding:18px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    transition:0.4s;
+
+    cursor:pointer;
+
+}
+
+.skill-card:hover{
+
+    background:#00e5ff;
+
+    color:#000;
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px cyan;
+
+}
+
+/* ==========================================
+   PROJECTS
+========================================== */
+
+.project-card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    transition:0.4s;
+
+    border-left:5px solid cyan;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px cyan;
+
+}
+
+.project-card h3{
+
+    color:#00e5ff;
+
+    margin-bottom:10px;
+
+}
+
+.project-card p{
+
+    color:#d1d5db;
+
+}
+
+/* ==========================================
+   CERTIFICATES
+========================================== */
+
+.certificate-card{
+
+    background:rgba(255,255,255,.08);
+
+    padding:18px;
+
+    border-left:5px solid cyan;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    transition:0.4s;
+
+}
+
+.certificate-card:hover{
+
+    transform:translateX(10px);
+
+    box-shadow:0 0 18px cyan;
+
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+#contact p{
+
+    margin:12px 0;
+
+    font-size:17px;
+
+}
+
+#contact strong{
+
+    color:#00e5ff;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    background:rgba(0,0,0,.4);
+
+    margin-top:50px;
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:cyan;
+
+    border-radius:10px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:900px){
+
+    nav{
+
+        flex-direction:column;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        margin-top:15px;
+
+    }
+
+    nav ul li{
+
+        margin:8px;
+
+    }
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        padding-top:150px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:42px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:24px;
+
+    }
+
+    .hero-image img{
+
+        width:230px;
+
+        height:230px;
+
+        margin-bottom:40px;
+
+    }
+
+    section{
+
+        padding:70px 8%;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
